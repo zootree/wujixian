@@ -151,7 +151,6 @@
     });
     parts.push(
       '<a class="wx-card wx-card-more" href="journal.html">' +
-      '<div class="wx-ph wx-ph-more"><span>看完整選手日誌 →</span></div>' +
       '<div class="wx-ct" style="border-top:2px solid var(--wx-teal)">' +
       '<span class="wx-eye">選手日誌</span>' +
       "<h3>看完整選手日誌 →</h3>" +

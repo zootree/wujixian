@@ -12,7 +12,7 @@
 .wx-l:hover{color:var(--wx-white)}
 .wx-l.on{color:var(--wx-cyan-mid)}
 .wx-ham{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;padding:0;background:none;border:0;cursor:pointer}
-.wx-ham span{display:block;height:2px;width:100%;border-radius:4px;background:var(--wx-white);transition:all .3s cubic-bezier(.4,0,.2,1)}
+.wx-ham span{display:block;height:2px;width:100%;border-radius:4px;background:var(--wx-white);transition:transform 160ms ease-out,opacity 160ms ease-out}
 .wx-ham.on span:nth-child(1){transform:translateY(8px) rotate(45deg)}
 .wx-ham.on span:nth-child(2){opacity:0}
 .wx-ham.on span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
@@ -25,8 +25,8 @@
 .wx-btn.sm{min-height:36px;padding:0 16px;font-size:13px}
 @media (max-width:968px){
  .wx-ham{display:flex}
- .wx-menu{position:absolute;top:100%;left:0;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:0 clamp(20px,4vw,80px) 16px;background:rgba(10,16,20,.98);border-bottom:1px solid var(--wx-line);opacity:0;visibility:hidden;transform:translateY(-10px);transition:all .3s cubic-bezier(.4,0,.2,1)}
- .wx-menu.open{opacity:1;visibility:visible;transform:none}
+ .wx-menu{position:absolute;top:100%;left:0;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:0 clamp(20px,4vw,80px) 16px;background:rgba(10,16,20,.98);border-bottom:1px solid var(--wx-line);opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity 160ms ease-out,transform 160ms ease-out,visibility 0s linear 160ms}
+ .wx-menu.open{opacity:1;visibility:visible;transform:none;transition-delay:0s}
  .wx-l{text-align:left;width:100%;padding:16px 0;font-size:14px;border-bottom:1px solid rgba(255,255,255,.06)}
  .wx-menu .wx-btn{width:100%;margin-top:16px}
 }
@@ -217,7 +217,7 @@ html{scroll-behavior:smooth}
 @media (max-width:768px){.wx-news-photos{gap:12px}}
 </style>
 <main class="aw-main">
-<h1 class="aw-h">選手日誌<span>工場訓練與日常紀錄，新到舊排列。</span></h1>
+<h1 class="aw-h">選手日誌<span>工場訓練與日常紀錄，新到舊排列</span></h1>
 <div id="wx-journal"></div>
 </main>
 <footer class="aw-foot"><div><p>無極限｜南港高工土建群技能競賽選手隊｜資料更新日期 2026/11/11</p><p>成績依校內報告與官方英雄榜整理，如有誤請告知。</p></div><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="wx-btn o" href="index.html#news">← 回最新動態</a><a class="wx-btn o" href="index.html">← 回首頁</a></div></footer></div>
