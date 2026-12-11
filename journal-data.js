@@ -20,6 +20,28 @@
 (function (global) {
   const JOURNAL = [
     {
+      id: "2026-12-08",
+      date: "2026/12/08",
+      tag: "選手訓練",
+      title: "12/8 選手訓練心得",
+      text: "大家加油，持續自我要求。",
+      photos: [
+        {
+          src: "images/news/2026-12-08-group.jpg",
+          alt: "12/8 選手訓練：工場集合",
+          width: 1200,
+          height: 1600
+        },
+        {
+          src: "images/news/2026-12-08-painting.jpg",
+          alt: "12/8 選手訓練：漆作裝潢指導",
+          width: 1200,
+          height: 1600
+        }
+      ],
+      videos: []
+    },
+    {
       id: "2026-11-26",
       date: "2026/11/26",
       tag: "工科賽",
